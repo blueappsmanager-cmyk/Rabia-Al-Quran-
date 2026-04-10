@@ -1,0 +1,467 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for Rabia Al Quran - A secure, private Quran reading application">
+    <title>Privacy Policy | Rabia Al Quran</title>
+    <style>
+        :root {
+            --bg-primary: #0f172a;
+            --bg-secondary: #1e293b;
+            --bg-card: #1e293b;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --accent: #10b981;
+            --accent-hover: #059669;
+            --border: #334155;
+            --shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.2);
+        }
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        color: var(--text-primary);
+        line-height: 1.6;
+        min-height: 100vh;
+        padding: 2rem 1rem;
+    }
+
+    .container {
+        max-width: 800px;
+        margin: 0 auto;
+        background: var(--bg-card);
+        border-radius: 24px;
+        box-shadow: var(--shadow);
+        overflow: hidden;
+        border: 1px solid var(--border);
+    }
+
+    header {
+        background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+        padding: 3rem 2rem;
+        text-align: center;
+        position: relative;
+    }
+
+    header::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.08'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        opacity: 0.3;
+    }
+
+    .app-icon {
+        width: 80px;
+        height: 80px;
+        background: rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(10px);
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 1.5rem;
+        font-size: 2.5rem;
+        border: 2px solid rgba(255, 255, 255, 0.3);
+        position: relative;
+        z-index: 1;
+    }
+
+    h1 {
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+        position: relative;
+        z-index: 1;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .subtitle {
+        color: rgba(255, 255, 255, 0.9);
+        font-size: 1rem;
+        font-weight: 500;
+        position: relative;
+        z-index: 1;
+    }
+
+    .meta-info {
+        background: rgba(15, 23, 42, 0.6);
+        border-bottom: 1px solid var(--border);
+        padding: 1.5rem 2rem;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1rem;
+        font-size: 0.875rem;
+    }
+
+    .meta-item {
+        display: flex;
+        flex-direction: column;
+        gap: 0.25rem;
+    }
+
+    .meta-label {
+        color: var(--text-muted);
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        font-weight: 600;
+    }
+
+    .meta-value {
+        color: var(--text-primary);
+        font-weight: 500;
+    }
+
+    main {
+        padding: 2.5rem 2rem;
+    }
+
+    section {
+        margin-bottom: 2.5rem;
+    }
+
+    section:last-child {
+        margin-bottom: 0;
+    }
+
+    h2 {
+        color: var(--accent);
+        font-size: 1.25rem;
+        font-weight: 600;
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    h2::before {
+        content: '';
+        display: inline-block;
+        width: 4px;
+        height: 1.25rem;
+        background: var(--accent);
+        border-radius: 2px;
+    }
+
+    p {
+        color: var(--text-secondary);
+        margin-bottom: 1rem;
+        line-height: 1.7;
+    }
+
+    ul {
+        list-style: none;
+        padding: 0;
+        margin-bottom: 1rem;
+    }
+
+    li {
+        color: var(--text-secondary);
+        padding: 0.5rem 0 0.5rem 1.75rem;
+        position: relative;
+        line-height: 1.6;
+    }
+
+    li::before {
+        content: '×';
+        position: absolute;
+        left: 0;
+        color: #ef4444;
+        font-weight: bold;
+        font-size: 1.2rem;
+        line-height: 1;
+    }
+
+    .highlight-box {
+        background: rgba(16, 185, 129, 0.1);
+        border-left: 4px solid var(--accent);
+        padding: 1.25rem;
+        border-radius: 0 12px 12px 0;
+        margin: 1.5rem 0;
+    }
+
+    .highlight-box p {
+        margin: 0;
+        color: var(--text-primary);
+        font-weight: 500;
+    }
+
+    .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        background: rgba(239, 68, 68, 0.1);
+        color: #ef4444;
+        padding: 0.25rem 0.75rem;
+        border-radius: 9999px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        margin-bottom: 1rem;
+    }
+
+    .badge.safe {
+        background: rgba(16, 185, 129, 0.1);
+        color: var(--accent);
+    }
+
+    .contact-section {
+        background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 2rem;
+        text-align: center;
+        margin-top: 3rem;
+    }
+
+    .contact-section h2 {
+        justify-content: center;
+        margin-bottom: 1rem;
+    }
+
+    .contact-section h2::before {
+        display: none;
+    }
+
+    .email-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        background: var(--accent);
+        color: white;
+        padding: 0.875rem 2rem;
+        border-radius: 12px;
+        text-decoration: none;
+        font-weight: 600;
+        margin-top: 1rem;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 6px -1px rgba(16, 185, 129, 0.2);
+    }
+
+    .email-link:hover {
+        background: var(--accent-hover);
+        transform: translateY(-2px);
+        box-shadow: 0 10px 15px -3px rgba(16, 185, 129, 0.3);
+    }
+
+    .email-link svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 2rem;
+        border-top: 1px solid var(--border);
+        color: var(--text-muted);
+        font-size: 0.875rem;
+    }
+
+    @media (max-width: 640px) {
+        body {
+            padding: 0;
+            background: var(--bg-primary);
+        }
+
+        .container {
+            border-radius: 0;
+            max-width: 100%;
+        }
+
+        header {
+            padding: 2rem 1.5rem;
+        }
+
+        h1 {
+            font-size: 1.5rem;
+        }
+
+        .meta-info {
+            grid-template-columns: 1fr;
+            padding: 1.25rem 1.5rem;
+        }
+
+        main {
+            padding: 1.5rem;
+        }
+
+        section {
+            margin-bottom: 2rem;
+        }
+    }
+
+    .check-item {
+        color: var(--text-secondary);
+        padding: 0.5rem 0 0.5rem 1.75rem;
+        position: relative;
+    }
+
+    .check-item::before {
+        content: '✓';
+        position: absolute;
+        left: 0;
+        color: var(--accent);
+        font-weight: bold;
+        font-size: 1.1rem;
+    }
+
+    .permission-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 0.5rem;
+        margin-top: 1rem;
+    }
+</style>
+
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="app-icon">📖</div>
+            <h1>Rabia Al Quran</h1>
+            <p class="subtitle">Privacy Policy</p>
+        </header>
+    <div class="meta-info">
+        <div class="meta-item">
+            <span class="meta-label">Developer</span>
+            <span class="meta-value">BlueApps</span>
+        </div>
+        <div class="meta-item">
+            <span class="meta-label">Package Name</span>
+            <span class="meta-value">com.blueappscalculator.myapp</span>
+        </div>
+        <div class="meta-item">
+            <span class="meta-label">Last Updated</span>
+            <span class="meta-value">10 April 2026</span>
+        </div>
+        <div class="meta-item">
+            <span class="meta-label">Version</span>
+            <span class="meta-value">1.0</span>
+        </div>
+    </div>
+
+    <main>
+        <section>
+            <h2>About This App</h2>
+            <p>Rabia Al Quran is a simple, elegant Quran reading application designed for spiritual reflection and daily recitation. The app provides access to the Holy Quran with an intuitive interface for reading and navigation.</p>
+            
+            <div class="highlight-box">
+                <p>🔒 This app does not require any login or sign-up. You can start reading immediately without creating an account or providing any personal information.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Data Collection & Privacy</h2>
+            <p>We respect your privacy completely. Rabia Al Quran is designed with a <strong>zero-data collection</strong> philosophy. The app does not collect, store, or share any personal user data whatsoever.</p>
+            
+            <p>Specifically, we do <strong>NOT</strong> collect:</p>
+            <ul>
+                <li>Name or personal identifiers</li>
+                <li>Email addresses</li>
+                <li>Phone numbers</li>
+                <li>Contacts from your device</li>
+                <li>Photos, media, or files</li>
+                <li>Precise location or address</li>
+                <li>Device identifiers or IP addresses</li>
+                <li>Login or account details</li>
+            </ul>
+
+            <div class="highlight-box">
+                <p>There is no user account system. You don't need to sign up or sign in to use any features of this app.</p>
+            </div>
+
+            <p>The app does not track users and does not use any analytics services. We have no idea how many times you open the app or which pages you read, and we prefer it that way.</p>
+        </section>
+
+        <section>
+            <h2>Permissions & Internet Usage</h2>
+            <p>Rabia Al Quran requires minimal permissions to function:</p>
+            
+            <div class="permission-grid">
+                <div class="check-item">Internet connection (for loading Quran content)</div>
+                <div class="check-item">Network state (to check connectivity)</div>
+            </div>
+
+            <p style="margin-top: 1rem;">The internet connection is used solely for essential functions such as reading Quran text or loading necessary app content. No personal data is transmitted to or stored by the developer during this process.</p>
+
+            <p>The app explicitly does <strong>NOT</strong> request access to:</p>
+            <ul>
+                <li>Contacts or address book</li>
+                <li>Camera</li>
+                <li>Microphone</li>
+                <li>Storage (for reading personal files)</li>
+                <li>Location services</li>
+                <li>SMS or call logs</li>
+            </ul>
+        </section>
+
+        <section>
+            <div class="badge safe">100% Ad-Free</div>
+            <h2>Advertisements & Third-Party Services</h2>
+            <p>Rabia Al Quran is completely free of advertisements. We believe in providing a serene, uninterrupted reading experience without commercial distractions.</p>
+            
+            <ul>
+                <li>No banner ads</li>
+                <li>No interstitial ads</li>
+                <li>No rewarded ads</li>
+                <li>No third-party SDKs (ad networks, analytics, or social login)</li>
+            </ul>
+
+            <div class="highlight-box">
+                <p>✓ No user tracking<br>
+                ✓ No profiling<br>
+                ✓ No cross-app or cross-site tracking</p>
+            </div>
+
+            <p>Because we collect no data, there is nothing to share with third parties. Your reading habits and preferences remain entirely private to your device.</p>
+        </section>
+
+        <section>
+            <h2>Children's Privacy / Age Limitation</h2>
+            <p>Rabia Al Quran is safe for all age groups and contains no harmful, inappropriate, or explicit content. The app is designed to be family-friendly and suitable for readers of all ages who wish to engage with the Holy Quran.</p>
+            
+            <p>However, the app is intended primarily for users aged <strong>13 and above</strong>. Since the app does not collect any personal data, it does not create additional privacy risks for younger users.</p>
+            
+            <p>Parents and guardians are encouraged to provide guidance to younger children using the app and to supervise their digital activities as appropriate.</p>
+        </section>
+
+        <section>
+            <h2>Changes to This Policy</h2>
+            <p>We may update this Privacy Policy from time to time to reflect changes in our practices or for other operational, legal, or regulatory reasons. Any changes will be posted on this page with an updated revision date.</p>
+            
+            <p>The "Last Updated" date at the top of this page will be changed whenever an update is made. We encourage users to review this page periodically to stay informed about our privacy practices.</p>
+            
+            <p>Your continued use of the app after any changes to this Privacy Policy will constitute your acknowledgment of the modifications and your consent to abide and be bound by the updated policy.</p>
+        </section>
+
+        <div class="contact-section">
+            <h2>Contact Us</h2>
+            <p>If you have any questions, concerns, or suggestions regarding this Privacy Policy or the app, please don't hesitate to reach out to us.</p>
+            
+            <a href="mailto:blueappsmanager@gmail.com" class="email-link">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                </svg>
+                blueappsmanager@gmail.com
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 BlueApps. All rights reserved.</p>
+        <p style="margin-top: 0.5rem; font-size: 0.75rem;">Rabia Al Quran - A Private & Secure Quran Reading Experience</p>
+    </footer>
+</div>
+</body>
+</html>
